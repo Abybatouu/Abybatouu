@@ -22,10 +22,10 @@ Mon ambition est de devenir **Data Scientist**, tout en développant une solide 
 ## ⚡ En bref
 
 - 🎓 Master 2 Business Intelligence – UCAD.
-- 📊 Formation Développement Data – Sonatel Academy / Orange Digital Center.
-- 🔍 Intérêt pour la Data Analytics, la Business Intelligence et la Data Engineering.
+- 📊 Formation en Développement Data – Sonatel Academy / Orange Digital Center.
+- 🔍 Intérêt pour la Data Analytics et la Business Intelligence.
+- ⚙️ Expérience en intégration, transformation et modélisation des données.
 - 🤖 Ambition de devenir Data Scientist et de développer mes compétences en Machine Learning et Intelligence Artificielle.
-- ⚙️ Expériences en intégration, transformation et modélisation des données.
 - 🌱 Intérêt particulier pour les projets Data appliqués à l'agriculture et au climat.
 - 🚀 Toujours curieuse d'apprendre et de relever de nouveaux défis.
 
@@ -56,10 +56,9 @@ Mon ambition est de devenir **Data Scientist**, tout en développant une solide 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-### 🤖 Machine Learning & Intelligence Artificielle
+### 🤖 Machine Learning
 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ### 🛠️ Outils & Environnement
@@ -71,18 +70,33 @@ Mon ambition est de devenir **Data Scientist**, tout en développant une solide 
 
 ---
 
-## 🚀 Projets
+## 🚀 Mes projets
 
-### 🌍 Assaman & Suuf – Data & Agriculture
+### 🌍 [Assaman & Suuf – Agroclimatologie & Aide à la décision agricole](https://github.com/abdoudjigo/assaman-suuf)
 
-Projet collectif autour de l'exploitation des données climatiques et agricoles pour accompagner la prise de décision dans le secteur agricole au Sénégal.
+Projet collectif visant à exploiter et croiser les données climatiques et agricoles pour accompagner la prise de décision dans le secteur agricole au Sénégal.
 
-- Collecte de données climatiques depuis une API.
-- Ingestion des données dans Snowflake avec Airbyte.
-- Participation à la modélisation multidimensionnelle.
-- Contribution à la valorisation des données pour l'aide à la décision.
+**Mes contributions :**
+- Récupération des données climatiques depuis une API.
+- Ingestion des données dans Snowflake à l'aide d'Airbyte.
+- Participation à la modélisation multidimensionnelle des données.
+- Vérification de la qualité et de la disponibilité des données intégrées.
 
 **Technologies :** Python, API, Airbyte, Snowflake, SQL, dbt, Apache Airflow.
+
+### 📦 [SenMarket – Projet de Data Engineering](https://github.com/Abybatouu/senmarket)
+
+**Projet personnel en cours de développement.**
+
+Conception progressive d'un pipeline de données complet, de l'ingestion au traitement et à la production, dans le cadre de travaux pratiques en Data Engineering.
+
+**Axes de travail :**
+- Ingestion et traitement des données.
+- Nettoyage et enrichissement des données.
+- Stockage et organisation des données en fichiers Parquet.
+- Structuration et automatisation progressive du pipeline.
+
+**Technologies :** Python, Pandas, Parquet, PyArrow, Git.
 
 ### 🌾 AgriSénégal – Machine Learning
 
@@ -90,31 +104,15 @@ Projet d'analyse et de classification des catégories de rendement agricole à p
 
 **Technologies :** Python, Pandas, Scikit-learn, Random Forest.
 
-### 📊 Senegal Economic Dashboard
-
-Projet de tableau de bord consacré à l'analyse de données économiques du Sénégal.
-
-🔗 [Voir le projet](https://github.com/Abybatouu/senegal-economic-dashboard)
-
-### 📈 AdventureWorks – Analyse des ventes
-
-Projet de Business Intelligence consacré à l'analyse des données de ventes avec Power BI.
-
-🔗 [Voir le projet](https://github.com/Abybatouu/adventureworks-powerbi-ventes)
-
-### 🚢 Titanic – Analyse de données
-
-Projet d'exploration et de visualisation des données Titanic avec Power BI, Power Query et DAX.
-
-🔗 [Voir le projet](https://github.com/Abybatouu/titanic-powerbi)
-
 ---
 
-## 📈 Mes statistiques GitHub
+## 📈 Mon activité GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abybatouu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+Retrouve mes dépôts, mes contributions et mes activités directement sur mon profil :
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abybatouu&layout=compact&theme=tokyonight&hide_border=true)
+[![Voir mon activité GitHub](https://img.shields.io/badge/Explorer-mes_contributions_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Abybatouu?tab=overview)
+
+[![Voir tous mes dépôts](https://img.shields.io/badge/Découvrir-mes_projets-2ea44f?style=for-the-badge&logo=github)](https://github.com/Abybatouu?tab=repositories)
 
 ---
 
