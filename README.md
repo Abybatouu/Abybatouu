@@ -1,16 +1,131 @@
-## Hi there 👋
+# 👋 Salut, moi c'est Aby Faye !
 
-<!--
-**Abybatouu/Abybatouu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Étudiante en Master 2 Business Intelligence | 📊 Data Analyst | ⚙️ Aspiring Data Engineer | 🤖 Aspiring Data Scientist
 
-Here are some ideas to get you started:
+📍 Dakar, Sénégal 🇸🇳
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-Abybatouu-181717?style=for-the-badge&logo=github)](https://github.com/Abybatouu)
+[![Email](https://img.shields.io/badge/Email-Me_contacter-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fayeaby120@gmail.com)
+
+---
+
+## 👩🏽‍💻 À propos de moi
+
+Je suis étudiante en **Master 2 Business Intelligence à l'Université Cheikh Anta Diop de Dakar (UCAD)** et je suis une formation en **Développement Data à Sonatel Academy – Orange Digital Center**.
+
+Passionnée par la donnée et ses possibilités, je m'intéresse particulièrement à la **Data Analytics, la Data Engineering et la Data Science**.
+
+J'aime explorer et analyser les données, concevoir des pipelines de traitement, développer des modèles de Machine Learning et transformer les données en informations pertinentes pour faciliter la prise de décision.
+
+Mon ambition est de devenir **Data Scientist**, tout en développant une solide expertise en Data Analytics et Data Engineering afin de maîtriser les différentes étapes de la valorisation de la donnée.
+
+## ⚡ En bref
+
+- 🎓 Master 2 Business Intelligence – UCAD.
+- 📊 Formation Développement Data – Sonatel Academy / Orange Digital Center.
+- 🔍 Intérêt pour la Data Analytics, la Business Intelligence et la Data Engineering.
+- 🤖 Ambition de devenir Data Scientist et de développer mes compétences en Machine Learning et Intelligence Artificielle.
+- ⚙️ Expériences en intégration, transformation et modélisation des données.
+- 🌱 Intérêt particulier pour les projets Data appliqués à l'agriculture et au climat.
+- 🚀 Toujours curieuse d'apprendre et de relever de nouveaux défis.
+
+---
+
+## 🧰 Stack technique
+
+### 🐍 Langages & Analyse de données
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+### 📊 Business Intelligence & Data Visualization
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=microsoft&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+### ⚙️ Data Engineering & Bases de données
+
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Airbyte](https://img.shields.io/badge/Airbyte-615EFF?style=flat-square&logo=airbyte&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+### 🤖 Machine Learning & Intelligence Artificielle
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+### 🛠️ Outils & Environnement
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Projets
+
+### 🌍 Assaman & Suuf – Data & Agriculture
+
+Projet collectif autour de l'exploitation des données climatiques et agricoles pour accompagner la prise de décision dans le secteur agricole au Sénégal.
+
+- Collecte de données climatiques depuis une API.
+- Ingestion des données dans Snowflake avec Airbyte.
+- Participation à la modélisation multidimensionnelle.
+- Contribution à la valorisation des données pour l'aide à la décision.
+
+**Technologies :** Python, API, Airbyte, Snowflake, SQL, dbt, Apache Airflow.
+
+### 🌾 AgriSénégal – Machine Learning
+
+Projet d'analyse et de classification des catégories de rendement agricole à partir de données agricoles.
+
+**Technologies :** Python, Pandas, Scikit-learn, Random Forest.
+
+### 📊 Senegal Economic Dashboard
+
+Projet de tableau de bord consacré à l'analyse de données économiques du Sénégal.
+
+🔗 [Voir le projet](https://github.com/Abybatouu/senegal-economic-dashboard)
+
+### 📈 AdventureWorks – Analyse des ventes
+
+Projet de Business Intelligence consacré à l'analyse des données de ventes avec Power BI.
+
+🔗 [Voir le projet](https://github.com/Abybatouu/adventureworks-powerbi-ventes)
+
+### 🚢 Titanic – Analyse de données
+
+Projet d'exploration et de visualisation des données Titanic avec Power BI, Power Query et DAX.
+
+🔗 [Voir le projet](https://github.com/Abybatouu/titanic-powerbi)
+
+---
+
+## 📈 Mes statistiques GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abybatouu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abybatouu&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Connectons-nous !
+
+Je suis ouverte aux échanges, aux collaborations et aux opportunités dans les domaines de la **Data Analytics, de la Business Intelligence, de la Data Engineering et de la Data Science**.
+
+📧 **Email :** [fayeaby120@gmail.com](mailto:fayeaby120@gmail.com)
+
+💻 **GitHub :** [github.com/Abybatouu](https://github.com/Abybatouu)
+
+---
+
+⭐ *Apprendre, construire, analyser et donner du sens à la donnée.*
